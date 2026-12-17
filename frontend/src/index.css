@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-purple: #8B5CF6;
+  --color-secondary-blue: #6366F1;
+  --color-accent: #A78BFA;
+  --color-main-background: #09090F;
+  --color-sidebar-background: #10101A;
+  --color-card-background: #141421;
+  --color-main-text: #F8FAFC;
+  --color-secondary-text: #94A3B8;
+  --color-success: #22C55E;
+  --color-on-success: #052E16;
+  --color-warning: #F59E0B;
+  --color-on-warning: #451A03;
+  --color-error: #EF4444;
+  --color-on-error: #1C1C1C;
+  --color-primary: #7C3AED;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #23005C;
+  --color-on-primary-container: #E9DDFF;
+  --color-secondary: #4F46E5;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #1E1B4B;
+  --color-on-secondary-container: #E1E0FF;
+  --color-surface: #09090F;
+  --color-on-surface: #F8FAFC;
+  --color-surface-container-low: #10101A;
+  --color-surface-container: #141421;
+  --color-surface-container-high: #1C1C2E;
+  --color-surface-container-highest: #26263B;
+  --color-on-surface-variant: #94A3B8;
+  --color-outline: #33334D;
+  --color-outline-variant: #1F1F33;
+}
+
+@layer base {
+  html {
+    background-color: #09090F;
+    color: #F8FAFC;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  body {
+    background-color: #09090F;
+    color: #F8FAFC;
+    overflow-x: hidden;
+  }
+}
